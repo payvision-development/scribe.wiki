@@ -1,6 +1,6 @@
 The main purpose of Scribe is to register each event from a release into the Freshservice platform. Each release must be accompanied by a change request that will be updated over the whole process until the release finish.
 
-The cornerstone of the application flow consist in an event router that will create a session for each release process. Each session is basically a channel where the events will be queued.
+The cornerstone of the application flow consist in an event router that will create a session for each release process. Each session is basically a channel where events will be queued.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/payvision-development/scribe/master/img/channels.jpg" alt="Scribe" width="750">
