@@ -1,11 +1,9 @@
-## Event flow
-
 The main purpose of Scribe is to register each event from a release into the Freshservice platform. Each release must be accompanied by a change request that will be updated over the whole process until the release finish.
 
 The cornerstone of the application flow consist in an event router that will create a session for each release process. Each session is basically a channel where the events will be queued.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/payvision-development/scribe/master/img/channels.jpg" alt="Scribe" width="850">
+  <img src="https://raw.githubusercontent.com/payvision-development/scribe/master/img/channels.jpg" alt="Scribe" width="750">
 </p>
 
 Inside a session, the status of a change created in Freshservice will be maintained until the release ends or timeouts.
@@ -33,7 +31,7 @@ The following events are received from Azure DevOps (VSTS):
 Every vss event belonging to a release will be handled in the same _session_. A session is represented by a channel in witch every event of the release will be added.
  
 <p align="center">
-  <img src="https://raw.githubusercontent.com/payvision-development/scribe/master/img/session.jpg" alt="Scribe" width="600">
+  <img src="https://raw.githubusercontent.com/payvision-development/scribe/master/img/session.jpg" alt="Scribe" width="550">
 </p>
 
 Each event received will result in an action over a Freshservice Change:
