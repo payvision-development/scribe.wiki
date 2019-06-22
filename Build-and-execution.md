@@ -13,7 +13,7 @@ export SCRIBE_VSTS_APIKEY="key"
 go run cmd/scribe/main.go
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/payvision-development/scribe/master/img/go-run.png" alt="go-run" width="700">
+  <img src="https://raw.githubusercontent.com/payvision-development/scribe/master/img/go-run.png" alt="go-run">
 </p>
 
 ## Docker
