@@ -1,4 +1,4 @@
-Web Hooks provides a way to send a JSON representation of an event to any service, to start sending this events go to your VSTS project service hooks page and configure the VSTS event to fire it when any of this event types occurs:
+Web Hooks provides a way to send a JSON representation of an event to any service, to start sending this events go to your Azure Devops project and under settings setup a new service hook to fire an event when any of this events types occur:
 
 - Release deployment started: `ms.vss-release.deployment-started-event`
 - Release deployment approval pending: `ms.vss-release.deployment-approval-pending-event`
