@@ -21,4 +21,4 @@ Create one service hook for each release deployment event:
   <br>
 </p>
 
-For more information about how to configure VSTS service hooks events go to: https://docs.microsoft.com/en-us/vsts/service-hooks/services/webhooks?view=vsts
+For more information about how to configure VSTS service hooks events go to: https://docs.microsoft.com/en-us/azure/devops/service-hooks/services/webhooks?view=azure-devops
