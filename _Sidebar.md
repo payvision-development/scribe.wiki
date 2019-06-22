@@ -6,4 +6,3 @@ Welcome to Scribe
 * [Execution flow](https://github.com/payvision-development/scribe/wiki/Execution-Flow)
 * [Configuration](https://github.com/payvision-development/scribe/wiki/Configuration)
 * [Freshservice](https://github.com/payvision-development/scribe/wiki/Freshservice)
-* [Roadmap](https://github.com/payvision-development/scribe/wiki/Roadmap)
