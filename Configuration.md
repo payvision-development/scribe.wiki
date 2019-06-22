@@ -5,7 +5,7 @@ Web Hooks provides a way to send a JSON representation of an event to any servic
 - Release deployment approval completed: `ms.vss-release.deployment-approval-completed-event`
 - Release deployment completed: `ms.vss-release.deployment-completed-event`
 
-Service Hook configuration:
+### Service Hook configuration
 
 - Service Hook URL: https://myhost/vss/release  
 - Resource details to send: All 
