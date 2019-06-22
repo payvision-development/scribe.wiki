@@ -12,7 +12,7 @@ Service Hook configuration:
 - Messages to send: All 
 - Detailed messages to send: All 
 
-![VSTS Service Hook creation](https://raw.githubusercontent.com/payvision-development/scribe/master/img/service-hook-configuration.gif)
+![Azure Devops service hook creation](https://raw.githubusercontent.com/payvision-development/scribe/master/img/service-hook-configuration.gif)
 
 Create one service hook for each release deployment event:
 
@@ -21,4 +21,4 @@ Create one service hook for each release deployment event:
   <br>
 </p>
 
-For more information about how to configure VSTS service hooks events go to: https://docs.microsoft.com/en-us/azure/devops/service-hooks/services/webhooks?view=azure-devops
+For more information about how to configure Azure Devops service hooks events go to: https://docs.microsoft.com/en-us/azure/devops/service-hooks/services/webhooks?view=azure-devops
