@@ -37,7 +37,7 @@ docker run --rm -it
     -p 8080:8080 scribe
 ```
 
-### Health endpoint
+## Health endpoint
 
 Check the health endpoint to verify the app is up and running:
 
