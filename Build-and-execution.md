@@ -46,7 +46,7 @@ GET /status HTTP/1.1
 
 {
     "Service": "Scribe",
-    "Description": "Azure Devops Release event integration with Freshservice",
+    "Description": ":rocket: Azure Devops continuous delivery audit in Freshservice",
     "Status": "OK",
     "Version": "1.1.0",
     "Info": {
